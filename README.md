@@ -72,9 +72,9 @@ Key findings:
 
 | Model | Accuracy | Recall | F1 | ROC-AUC |
 |---------|---------:|---------:|---------:|---------:|
-| Logistic Regression | 0.8041 | 0.5668 | 0.6057 | 0.8409 |
-| Random Forest | 0.7913 | 0.5106 | 0.5685 | 0.8419 |
-| XGBoost | 0.78426 | 0.5053 | 0.5543 | 0.8242 |
+| Logistic Regression | 80.41% | 0.5668 | 0.6057 | 0.84094 |
+| Random Forest | 79.13% | 0.5106 | 0.5685 | 0.84196 |
+| XGBoost | 78.43% | 0.5053 | 0.5543 | 0.82421 |
 
 ## Best Model
 
