@@ -80,8 +80,20 @@ def predict(data: CustomerData):
         "CLTV": data.CLTV
     }])
 
-    categorical_cols = input_df.select_dtypes(include="object").columns
-    input_df[categorical_cols] = input_df[categorical_cols].astype(str)
+    cate_cols = [
+        "Gender", "Senior Citizen", "Partner", "Dependents",
+        "Phone Service", "Multiple Lines", "Internet Service",
+        "Online Security", "Online Backup", "Device Protection",
+        "Tech Support", "Streaming TV", "Streaming Movies",
+        "Contract", "Paperless Billing", "Payment Method"
+    ]
+
+    num_cols = [
+        "Latitude", "Longitude", "Tenure Months",
+        "Monthly Charges", "Total Charges", "CLTV"
+    ]
+    input_df[cate_cols] = input_df[cate_cols].astype(str)
+    input_df[num_cols] = input_df[num_cols].apply(pd.to_numeric)
 
     input_processed = preprocessor.transform(input_df)
 
